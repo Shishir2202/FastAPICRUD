@@ -1,8 +1,6 @@
 from tables import create_tables
-from crud_operations import create_user, get_user_by_id
+from crud_operations import create_user
 
 # create_tables()
-
-create_user('Shishir', 'aabc@google.com')
-
-print(get_user_by_id(1))
+# create_user('eqrefdsvsd','dasdds@gmail.com')
+create_user('abcd','abcd@gmail.com')
